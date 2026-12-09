@@ -2,9 +2,7 @@
 .stfolder/
 
 # Obsidian workspace state
-./info/.obsidian/workspace.json
-./info/.obsidian/workspace-mobile.json
-./info/.obsidian/workspaces.json
+.obsidian/
 
 # OS
 .DS_Store

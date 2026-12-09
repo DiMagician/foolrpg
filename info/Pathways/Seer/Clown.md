@@ -1,1 +1,0 @@
-- Sequence 8 of [[Seer Pathway]]

@@ -1,1 +1,0 @@
-- Sequence 1 of [[Seer Pathway]]

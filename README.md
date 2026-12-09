@@ -2,11 +2,11 @@
 
 ![PRESGARD DI HELLIS](./praise.svg)
 
-That's a project of a RPG system based on the world of **Lord of the Mysteries** by **Cuttlefish That Loves Diving**
+Esse projeto é de um sistema de RPG baseado no mundo de **Lord of the Mysteries** do **Cuttlefish That Loves Diving**
 
-> U ask me why? 'Cause I love LoTM
+> Por quê? Porque LoTM é vida
 
-# Credits ✍️
+# Creditos ✍️
 
-Made with ☕ by a Fool's Praiser [(@Laub)](https://github.com/davialvesdev)
+Made with ☕ by a Fool's Praiser [(@Magis)](https://github.com/dimagician)
 
