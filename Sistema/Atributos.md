@@ -1,35 +1,38 @@
-Pensei nos seguintes atributos:
-- **[[#Força]] - FOR** 
-- **[[#Destreza]] - DES**
-- **[[#Constituição]] - CON**
-- **[[#Inteligência]] - INT**
-- **[[#Carisma]] - CAR** (convencer pessoas, intimidar, atuar, etc)
-- **[[#Espírito]] - ESP** (misticismo, resistência mental,  etc)
+Todo ser vivo possui **seis atributos** fundamentais que definem suas capacidades físicas, mentais e espirituais:
 
-Todo personagem começaria com **1 ponto** em cada atributo, podendo, na criação de personagem, distribuir outros **4 pontos** entre os atributos, com  um máximo de **3 pontos** em um mesmo atributo.
-A pessoa também poderia zerar algum atributo, ganhando **1 ponto adicional** para cada atributo zerado
+| Atributo | Sigla | Descrição |
+| :--- | :---: | :--- |
+| **Força** | `FOR` | Capacidade física natural. |
+| **Destreza** | `DES` | Agilidade e velocidade. |
+| **Constituição** | `CON` | Saúde e vigor físico. |
+| **Inteligência** | `INT` | Conhecimento e raciocínio lógico. |
+| **Carisma** | `CAR` | Habilidade social, persuasiva e manipulativa. |
+| **Espírito** | `ESP` | Controle e afinidade espiritual. |
 
-Os atributos vão afetar diretamente as [[Perícias]], o [[Status]] e o [[Combate]]
+> [!tip] Criação de Personagem
+> - **Base:** todo personagem começa com **`1` ponto** em cada atributo.
+> - **Distribuição:** o jogador recebe **`4` pontos extras** para distribuir livremente, respeitando o limite máximo de **`3` pontos** em um único atributo.
+> - **Redução:** é permitido reduzir um ou mais atributos para **`0`**, ganhando **`+1` ponto adicional** para cada atributo zerado.
 
-## Força
-**Força** se refere à capacidade física natural do personagem. Ela influencia em testes físicos, no quanto o personagem consegue carregar, no dano causado por armas corpo a corpo, etc.
-
-## Destreza
-**Destreza** se refere à agilidade e velocidade do personagem. Ela influencia em testes que exigem mobilidade ou furtividade, na **Evasão** do personagem, no **Deslocamento** do  personagem, no dano causado por projéteis ou armas a longa distância, etc.
-
-## Constituição
-**Constituição** se refere à resistência física e saúde do personagem. Ela influencia em testes de **Vitalidade**, nos **Pontos de Vida** do personagem, na **Defesa** do personagem e na sua capacidade de resistir a efeitos físicos ou biológicos.
-
-## Inteligência
-**Inteligência** se refere ao conhecimento e raciocínio lógico  do personagem. Ela influencia em testes que exijam capacidade cognitiva e no aprendizado de perícias.
-
-## Carisma
-**Carisma** se refere à habilidade social, manipulativa e persuasiva do personagem. Ela influencia em testes que envolvam se relacionar de alguma forma com outros seres.
-
-## Espírito
-**Espírito** se refere à afinidade do personagem com a **Espiritualidade**. Ele influencia em testes que envolvam o plano astral, conhecimentos místicos, seres e criaturas sobrenaturais, nos **Pontos de Espiritualidade** do personagem e na sua **Tenacidade.**
+---
 
 ## Bônus de Atributo
-Quando o personagem realiza um teste em uma perícia qualquer, o valor do seu atributo relacionado àquela perícia fornece um bônus no teste de **metade do valor do atributo** (sempre arredondando para baixo), com a exceção sendo apenas quando um atributo é **zero**, nesses casos, o bônus de atributo é **-2**.
- 
-#sistema #criacaodepersonagem 
+
+Os atributos variam de **`0` a `10`**, onde cada valor representa um patamar de existência e define o **Bônus de Atributo (`BA`)** aplicado aos testes:
+
+| Nível              | Valor | Bônus (`BA`) | Descrição                                                |
+| :----------------- | :---: | :----------: | :------------------------------------------------------- |
+| **Debilitado**     |  `0`  |     `-3`     | Possui algum problema ou debilidade grave.               |
+| **Fraco**          |  `1`  |     `-1`     | Está abaixo da média humana.                             |
+| **Mediano**        |  `2`  |     `0`      | Está dentro da média humana.                             |
+| **Acima da média** |  `3`  |     `+1`     | Supera a média comum.                                    |
+| **Forte**          |  `4`  |     `+3`     | Destaca-se notavelmente entre os humanos.                |
+| **Limite humano**  |  `5`  |     `+5`     | Atingiu o ápice possível para um humano normal.          |
+| **Sobre-humano**   |  `6`  |  `1d6 + 5`   | Superou as limitações naturais humanas.                  |
+| **Transcendente**  |  `7`  |  `3d8 + 5`   | Está em um patamar que transcende a existência mortal.   |
+| **Angelical**      |  `8`  | `2d20 + 10`  | Equipara-se ao nível de um Anjo.                         |
+| **Divino**         |  `9`  | `3d20 + 15`  | Equipara-se ao nível de uma Divindade.                   |
+| **Irreal**         | `10`  | `5d20 + 20`  | Encontra-se em um nível incompreensível ou inimaginável. |
+
+---
+#sistema #personagem #atributos
